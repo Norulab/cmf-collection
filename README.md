@@ -6,6 +6,8 @@ Five free native 466 × 466 watchfaces with an always-on display. Each watchface
 
 ![Rendered BIN previews](preview.png)
 
+[Installation guide and downloads](https://norulab.com/en/watch-faces/#atelier-cmf) · [Français](https://norulab.com/fr/cadrans/#atelier-cmf) · [Español](https://norulab.com/es/esferas/#atelier-cmf) · [Català](https://norulab.com/ca/esferes/#atelier-cmf)
+
 ## Downloads
 
 * [Quai 08](https://github.com/Norulab/cmf-collection/releases/download/v1.0.0/quai-08.bin) · split station panels

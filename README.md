@@ -40,3 +40,7 @@ Norulab's artwork and scripts are distributed under the MIT license. The separat
 ## More from Norulab
 
 [Explore the Atelier collection](https://norulab.com/en/watch-faces/#atelier-15) or [ask about a custom design for a round AMOLED display](https://norulab.com/en/watch-faces/#watch-face-licensing).
+
+**Free Garmin editions** · [Magnétique](https://norulab.com/garmin-watch-faces/magnetique/) · [Motel 59](https://norulab.com/garmin-watch-faces/motel-59/) · [Ligne de fuite](https://norulab.com/garmin-watch-faces/ligne-de-fuite/)
+
+**Wear OS 4+** · [Papier, a separate paid watch face](https://norulab.com/en/watch-faces/papier-wear-os/)

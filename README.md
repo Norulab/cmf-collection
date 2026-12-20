@@ -1,3 +1,5 @@
+<a href="https://norulab.com/en/watch-faces/#atelier-15"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" width="56" height="56" alt="Norulab"></a>
+
 # Norulab • CMF Watch Pro 2
 
 Five free native 466 × 466 watchfaces with an always-on display. Each watchface shows 24-hour time and month-day. The lower row shows the minimal always-on mode. Illustrations are static. Only the time and date change.
@@ -32,3 +34,7 @@ sh build.sh
 The Python renderer generates independent reference images at six dates and times, including leap day and New Year's midnight. The Node script builds each file, reopens it, checks a byte-for-byte round trip and compares all 466 × 466 pixels in both modes against the references after RGB565 conversion. Per-face reports are under qa/.
 
 Norulab's artwork and scripts are distributed under the MIT license. The separate [FMC editor](https://github.com/fmctools/fmc/tree/f10e02ec1d7cbcb058ebe75307f39c9f208ffe4b) retains its own AGPL licence and is not bundled. [Norulab watchfaces](https://norulab.com/en/watch-faces/).
+
+## More from Norulab
+
+[Explore the Atelier collection](https://norulab.com/en/watch-faces/#atelier-15) or [ask about a custom design for a round AMOLED display](https://norulab.com/en/watch-faces/#watch-face-licensing).

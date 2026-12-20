@@ -1,0 +1,34 @@
+# Norulab • CMF Watch Pro 2
+
+Five free native 466 × 466 watchfaces with an always-on display. Each watchface shows 24-hour time and month-day. The lower row shows the minimal always-on mode. Illustrations are static. Only the time and date change.
+
+![Rendered BIN previews](preview.png)
+
+## Downloads
+
+* [Quai 08](https://github.com/Norulab/cmf-collection/releases/download/v1.0.0/quai-08.bin) · split station panels
+* [Balise](https://github.com/Norulab/cmf-collection/releases/download/v1.0.0/balise.bin) · luminous radar
+* [Magnétique](https://github.com/Norulab/cmf-collection/releases/download/v1.0.0/magnetique.bin) · dot matrix
+* [Motel 59](https://github.com/Norulab/cmf-collection/releases/download/v1.0.0/motel-59.bin) · neon sign
+* [Ligne de fuite](https://github.com/Norulab/cmf-collection/releases/download/v1.0.0/ligne-de-fuite.bin) · sunset drive
+
+Download one file, open it in the [FMC](https://fmc.tools/) watchface editor, check its preview, then follow the editor's watchface transfer instructions for your paired Watch Pro 2. Use the watchface import flow only. These are not firmware updates or Nothing X album images.
+
+Hardware preview. Transfer and display on a physical watch are unverified. These files passed the FMC size and compatibility checks for both watch_pro_2 and watch_3_pro. The target for this edition is the Watch Pro 2. This is independent community software.
+
+## Build and verification
+
+Install Python 3, Pillow, Node and npm. From this source directory:
+
+```sh
+export FMC="$(mktemp -d)"
+export TOOLS="$(mktemp -d)"
+git clone https://github.com/fmctools/fmc.git "$FMC"
+git -C "$FMC" checkout f10e02ec1d7cbcb058ebe75307f39c9f208ffe4b
+npm install --prefix "$TOOLS" esbuild@0.28.2 @napi-rs/canvas@1.2.1
+sh build.sh
+```
+
+The Python renderer generates independent reference images at six dates and times, including leap day and New Year's midnight. The Node script builds each file, reopens it, checks a byte-for-byte round trip and compares all 466 × 466 pixels in both modes against the references after RGB565 conversion. Per-face reports are under qa/.
+
+Norulab's artwork and scripts are distributed under the MIT license. The separate [FMC editor](https://github.com/fmctools/fmc/tree/f10e02ec1d7cbcb058ebe75307f39c9f208ffe4b) retains its own AGPL licence and is not bundled. [Norulab watchfaces](https://norulab.com/en/watch-faces/).

@@ -1,0 +1,87 @@
+{
+  "octets": 29961,
+  "sha256": "6826580f73b2cf7ca5d09006d17b3dc84e09364e44cdd3e98d3671e13aa3990e",
+  "ressources": 34,
+  "memoire_ecrans": [
+    448648,
+    437164
+  ],
+  "modes": [
+    "main",
+    "aod"
+  ],
+  "rendus": [
+    {
+      "time": "2026-12-04T10:08:00",
+      "mode": "main",
+      "pixels": 217156,
+      "sha256_rgba": "ec5d2191e0ae4f776a7d4531ba6ca24c3203fc5ca4f8623c4de48b0ea5c03886"
+    },
+    {
+      "time": "2026-12-04T10:08:00",
+      "mode": "aod",
+      "pixels": 217156,
+      "sha256_rgba": "0292be3fe930eaf8b2f323b52895b5c43f25f7168112222b2da8b5cb82609870"
+    },
+    {
+      "time": "2026-12-04T10:09:00",
+      "mode": "main",
+      "pixels": 217156,
+      "sha256_rgba": "899d75334defdee74a9dca129df1acca104b7a30d33ff77e65755959c422801e"
+    },
+    {
+      "time": "2026-12-04T10:09:00",
+      "mode": "aod",
+      "pixels": 217156,
+      "sha256_rgba": "281945b10829d8666f226573634f4e87f6cef561ed3b2fc6737ecce12f7a0f7d"
+    },
+    {
+      "time": "2028-02-28T23:59:00",
+      "mode": "main",
+      "pixels": 217156,
+      "sha256_rgba": "b849fefc858bba8f15d59548e5eb6b2bdd27be0d02e2934534f69e4c5ce0f9bc"
+    },
+    {
+      "time": "2028-02-28T23:59:00",
+      "mode": "aod",
+      "pixels": 217156,
+      "sha256_rgba": "00237a48733ecb50282e6faee71d1ff26072e5937a7e0e434fbda96d9d3eb621"
+    },
+    {
+      "time": "2028-02-29T00:00:00",
+      "mode": "main",
+      "pixels": 217156,
+      "sha256_rgba": "a556db345b8d3a7297c615cc69e852bda8cea950b280fe68b3c573fa6bb82f7d"
+    },
+    {
+      "time": "2028-02-29T00:00:00",
+      "mode": "aod",
+      "pixels": 217156,
+      "sha256_rgba": "5596845835a3765f9c024f41228c647d18443ae4b3d345af8225acaa51d84cd2"
+    },
+    {
+      "time": "2028-12-31T23:59:00",
+      "mode": "main",
+      "pixels": 217156,
+      "sha256_rgba": "79ed6887e7bbac0c68bc1d8b6a75a2d5ddcff0de77207f60d9819d894631343c"
+    },
+    {
+      "time": "2028-12-31T23:59:00",
+      "mode": "aod",
+      "pixels": 217156,
+      "sha256_rgba": "00237a48733ecb50282e6faee71d1ff26072e5937a7e0e434fbda96d9d3eb621"
+    },
+    {
+      "time": "2029-01-01T00:00:00",
+      "mode": "main",
+      "pixels": 217156,
+      "sha256_rgba": "f22bd0d1b665f7913fdafd980d91f81bde20d00c317e009ab0b6fc219f42f5f6"
+    },
+    {
+      "time": "2029-01-01T00:00:00",
+      "mode": "aod",
+      "pixels": 217156,
+      "sha256_rgba": "5596845835a3765f9c024f41228c647d18443ae4b3d345af8225acaa51d84cd2"
+    }
+  ]
+}

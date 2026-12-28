@@ -2,6 +2,8 @@
 
 # Norulab • CMF Watch Pro 2
 
+[简体中文安装指南](README.zh-CN.md)
+
 Five free native 466 × 466 watchfaces with an always-on display. Each watchface shows 24-hour time and month-day. The lower row shows the minimal always-on mode. Illustrations are static. Only the time and date change.
 
 ![Rendered BIN previews](preview.png)
@@ -19,6 +21,8 @@ Five free native 466 × 466 watchfaces with an always-on display. Each watchface
 Download one file, open it in the [FMC](https://fmc.tools/) watchface editor, check its preview, then follow the editor's watchface transfer instructions for your paired Watch Pro 2. Use the watchface import flow only. These are not firmware updates or Nothing X album images.
 
 Hardware preview. Transfer and display on a physical watch are unverified. These files passed the FMC size and compatibility checks for both watch_pro_2 and watch_3_pro. The target for this edition is the Watch Pro 2. This is independent community software.
+
+More designs · [Rivage on FMC](https://norulab.com/en/watch-faces/#rivage-cmf) · [Album background guide](https://norulab.com/en/watch-faces/crique-azur/#cmf-album)
 
 ## Build and verification
 

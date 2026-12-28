@@ -45,4 +45,4 @@ Norulab's artwork and scripts are distributed under the MIT license. The separat
 
 [Compare ten paid Garmin designs and see prices for France and Spain](https://norulab.com/en/watch-faces/#atelier-garmin) · [Check compatibility by watch model](https://norulab.com/en/watch-faces/garmin-collection/#finder)
 
-**Wear OS 4+** · [Papier, a separate paid watch face](https://norulab.com/en/watch-faces/papier-wear-os/)
+**Wear OS 4+** · [Papier, a separate paid watch face](https://norulab.com/en/watch-faces/papier-wear-os/) · [Explore the Wear OS collection](https://norulab.com/en/watch-faces/wear-os/)

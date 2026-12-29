@@ -24,6 +24,10 @@ Norulab 为 CMF Watch Pro 2 制作了五款免费原生表盘，分辨率为 466
 
 [更多作品 · Rivage](https://norulab.com/en/watch-faces/#rivage-cmf) · [相册背景安装指南](https://norulab.com/en/watch-faces/crique-azur/#cmf-album) · [构建与校验说明（英文）](README.md#build-and-verification)
 
+### Android 社区表盘
+
+[CMF Watch Client](https://github.com/ArunaK-netizen/cmf_watch_client) 是独立的 Android 应用，可读取 Watch Pro 2 的 FMC 表盘目录。在「设备 → 表盘 → 社区」中搜索 **Norulab** 或 **Crique Azur**，确认预览和型号后再选择安装到手表。[Rivage 页面](https://fmc.tools/market/jxvi4nmvevsnne5) 已在 FMC 公开。应用内显示和实机传输仍待测试。
+
 ## Garmin 和 Wear OS 版本
 
 Garmin 免费表盘：[Magnétique](https://norulab.com/garmin-watch-faces/magnetique/) · [Motel 59](https://norulab.com/garmin-watch-faces/motel-59/) · [Ligne de fuite](https://norulab.com/garmin-watch-faces/ligne-de-fuite/)

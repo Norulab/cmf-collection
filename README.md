@@ -24,6 +24,8 @@ Hardware preview. Transfer and display on a physical watch are unverified. These
 
 More designs · [Rivage on FMC](https://norulab.com/en/watch-faces/#rivage-cmf) · [Album background guide](https://norulab.com/en/watch-faces/crique-azur/#cmf-album)
 
+For a photo background instead, use the [Crique Azur PNG and Nothing X guide](https://norulab.com/en/watch-faces/crique-azur/#cmf-album) for Watch Pro 2. The album dial uses a PNG rather than a BIN.
+
 ## Build and verification
 
 Install Python 3, Pillow, Node and npm. From this source directory:

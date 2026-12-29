@@ -23,3 +23,9 @@ Norulab 为 CMF Watch Pro 2 制作了五款免费原生表盘，分辨率为 466
 这些社区预览版已通过 FMC 对 watch_pro_2 和 watch_3_pro 的尺寸及兼容性检查。此版本仅面向 Watch Pro 2，实机传输和显示效果仍待验证。
 
 [更多作品 · Rivage](https://norulab.com/en/watch-faces/#rivage-cmf) · [相册背景安装指南](https://norulab.com/en/watch-faces/crique-azur/#cmf-album) · [构建与校验说明（英文）](README.md#build-and-verification)
+
+## Garmin 和 Wear OS 版本
+
+Garmin 免费表盘：[Magnétique](https://norulab.com/garmin-watch-faces/magnetique/) · [Motel 59](https://norulab.com/garmin-watch-faces/motel-59/) · [Ligne de fuite](https://norulab.com/garmin-watch-faces/ligne-de-fuite/)
+
+[查看十款 Garmin 付费表盘的价格](https://norulab.com/en/watch-faces/#atelier-garmin) · [按 Garmin 手表型号筛选](https://norulab.com/en/watch-faces/garmin-collection/#finder) · [Wear OS 版 Papier](https://norulab.com/en/watch-faces/papier-wear-os/)

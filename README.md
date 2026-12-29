@@ -26,6 +26,10 @@ More designs · [Rivage on FMC](https://norulab.com/en/watch-faces/#rivage-cmf) 
 
 For a photo background instead, use the [Crique Azur PNG and Nothing X guide](https://norulab.com/en/watch-faces/crique-azur/#cmf-album) for Watch Pro 2. The album dial uses a PNG rather than a BIN.
 
+### FMC Companion on iPhone
+
+In [FMC Companion](https://github.com/fmctools/companion), open **Watch faces** and search for **Norulab** or **Crique Azur**. This route uses the regular FMC catalogue, which differs from the figOS app store. The six Norulab BIN files passed the local WireKit checks for Watch Pro 2 and Watch 3 Pro. This collection targets Watch Pro 2. In-app availability and physical transfer remain unverified.
+
 ### Android community gallery
 
 [CMF Watch Client](https://github.com/ArunaK-netizen/cmf_watch_client) is an independent Android app that reads the FMC catalogue for Watch Pro 2. Open **Device → Watch faces → Community** and search for **Norulab** or **Crique Azur**. Check the preview and device before using **Install on watch**. The [Rivage listing](https://fmc.tools/market/jxvi4nmvevsnne5) is public on FMC. In-app availability and transfer still need testing.

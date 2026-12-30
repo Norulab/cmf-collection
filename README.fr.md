@@ -14,4 +14,8 @@ Télécharge un BIN, ouvre-le dans l’éditeur de cadrans [FMC](https://fmc.too
 
 [Guide CMF](https://norulab.com/fr/cadrans/#atelier-cmf) · [Collection Garmin](https://norulab.com/fr/cadrans/#atelier-garmin) · [Commander un cadran](https://norulab.com/fr/cadrans/#watch-face-licensing)
 
+**Les mêmes cadrans gratuits sur Garmin**
+
+[Quai 08](https://norulab.com/fr/cadrans/collection-garmin/quai-08/) · [Balise](https://norulab.com/fr/cadrans/collection-garmin/balise/) · [Magnétique](https://norulab.com/garmin-watch-faces/fr/magnetique/) · [Motel 59](https://norulab.com/garmin-watch-faces/fr/motel-59/) · [Ligne de fuite](https://norulab.com/garmin-watch-faces/fr/ligne-de-fuite/)
+
 [English](README.md) · [简体中文](README.zh-CN.md)

@@ -2,7 +2,7 @@
 
 # Norulab • CMF Watch Pro 2
 
-[简体中文安装指南](README.zh-CN.md)
+[简体中文安装指南](README.zh-CN.md) · [Français](README.fr.md) · [Español](README.es.md) · [Català](README.ca.md)
 
 Five free native 466 × 466 watchfaces with an always-on display. Each watchface shows 24-hour time and month-day. The lower row shows the minimal always-on mode. Illustrations are static. Only the time and date change.
 

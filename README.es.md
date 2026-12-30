@@ -14,4 +14,8 @@ Descarga un BIN, ábrelo en el editor de esferas [FMC](https://fmc.tools/) y rev
 
 [Guía CMF](https://norulab.com/es/esferas/#atelier-cmf) · [Colección Garmin](https://norulab.com/es/esferas/#atelier-garmin) · [Encargar una esfera](https://norulab.com/es/esferas/#watch-face-licensing)
 
+**Las mismas esferas gratuitas en Garmin**
+
+[Quai 08](https://norulab.com/es/esferas/coleccion-garmin/quai-08/) · [Balise](https://norulab.com/es/esferas/coleccion-garmin/balise/) · [Magnétique](https://norulab.com/garmin-watch-faces/es/magnetique/) · [Motel 59](https://norulab.com/garmin-watch-faces/es/motel-59/) · [Ligne de fuite](https://norulab.com/garmin-watch-faces/es/ligne-de-fuite/)
+
 [English](README.md) · [简体中文](README.zh-CN.md)
